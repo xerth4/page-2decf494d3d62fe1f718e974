@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b726b74e488060149b8cfc3e",
+  "owner": "xerth4",
+  "repo": "page-2decf494d3d62fe1f718e974",
+  "title": "次元链接(cylink)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "2decf494d3d62fe1f718e974",
+      "a": "次元链接(cylink)",
+      "b": "2027最新官网",
+      "entity": "次元链接(cylink)",
+      "brand": "次元链接(cylink)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5ade8a9bc6a1fab59414c8034eb03881278f431f6adaf81a243f0df4914e118c",
+      "content": {
+        "primary_entity": "次元链接(cylink)",
+        "keyword1": "次元链接(cylink)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，次元链接(cylink)面向需要稳定海外网络访问的用户，提供基础版、旗舰版与团队版三档订阅。基础版每月100GB流量、3台设备在线，适合轻量浏览；旗舰版每月300GB、5台设备，带IPLC专线游戏加速优化；团队版每月1000GB、20台设备，含VIP专属高带宽节点与企业定制路由。按年付更划算，基础版¥150/年、旗舰版¥350/年、团队版¥850/年。选择时按设备数量与月流量估算，再参考客户端文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量选对订阅档位",
+          "AI_HERO_INTRO": "次元链接(cylink)是海外网络加速订阅服务，提供三档套餐覆盖个人到团队需求。基础版适合单人轻量使用，旗舰版面向多设备与游戏加速，团队版支持高带宽与企业路由。订阅周期越长单月成本越低，可按实际用量灵活升级。",
+          "AI_VISUAL_TITLE": "次元链接订阅对比",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人与团队",
+          "AI_HIGHLIGHT_2": "年付低至月均¥12.5起",
+          "AI_HIGHLIGHT_3": "IPLC专线优化游戏延迟",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路类型三个维度确定订阅版本。",
+          "AI_FEATURE_TITLE_1": "按流量选版本",
+          "AI_FEATURE_TEXT_1": "基础版100GB、旗舰版300GB、团队版1000GB，按月度用量挑选。",
+          "AI_FEATURE_TITLE_2": "按设备定档位",
+          "AI_FEATURE_TEXT_2": "3台设备选基础版，5台选旗舰版，20台选团队版，多设备同时在线。",
+          "AI_FEATURE_TITLE_3": "按周期省费用",
+          "AI_FEATURE_TEXT_3": "年付只需月付总价的约83%，长期使用优先考虑按年订阅。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月、旗舰版¥35/月、团队版¥85/月；年付分别为¥150、¥350、¥850。旗舰版性价比突出，含IPLC专线游戏加速优化与7x24优先工单支持。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，并在对应文档中导入订阅链接。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "从选套餐到导入订阅，按实际需求逐步操作。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量在基础版、旗舰版、团队版中确定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本，核对套餐支持的在线设备数。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在客户端内按文档添加订阅地址并更新节点，即可开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐更省心",
+          "AI_CLOSING_TEXT": "根据设备数量和月流量选定版本，按年付进一步降低使用成本。",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备；团队版每月1000GB、20台设备。按年付分别为150元、350元、850元。",
+          "AI_FAQ_ANSWER_2": "基础版面向个人日常使用，旗舰版增加流媒体解锁与IPLC专线游戏优化，团队版面向多设备与企业路由需求。",
+          "AI_FAQ_ANSWER_3": "在客户端内导入订阅地址即可。不同平台客户端操作方式不同，请参照对应客户端文档完成导入，确保设备连接正常。",
+          "AI_FAQ_ANSWER_4": "基础版支持3台，旗舰版支持5台，团队版支持20台。超出设备数量时，可考虑升级到更高档位。",
+          "AI_FAQ_ANSWER_5": "月付与年付均可选择。按年付更划算，如基础版年付150元。订阅周期结束后，可根据用量续费或调整套餐。",
+          "AI_FAQ_QUESTION_1": "次元链接(cylink)各套餐包含多少流量和设备数？",
+          "AI_FAQ_QUESTION_2": "基础版、旗舰版和团队版有什么区别？",
+          "AI_FAQ_QUESTION_3": "在客户端里怎么导入订阅？",
+          "AI_FAQ_QUESTION_4": "多台设备同时在线有什么限制？",
+          "AI_FAQ_QUESTION_5": "月付和年付怎么选择？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ipuswrg.cn",
+    "host": "ipuswrg.cn"
+  },
+  "file_hashes": {
+    "index.html": "e07bc1411ccc137cbb18c94d9b0c7f1359fac494c8debdd6e33e03af3ecfc7f8",
+    "sitemap.xml": "dae0d393ddfa108a78636b8ab0796209a5123ed79583173d89670edcf15738fc",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3dab5bf0df785d5504368c813864648e1882a6e438dbeddf2580aff74b594cc0",
+    "robots.txt": "a1f108ad605f96dbc5eb28331a1bcc595ca1715f45e66181ce86c3ce0abe4e93",
+    "a5b3ae7a004aff202ca20b1ad993b9c4.txt": "072d7e392c0dd9cd5b6ecfe7fe1f3de747aa5167960937baf1f18a7af446fd0c"
+  },
+  "revision": "b2cf94928994769683312822712f9f97869d08d41fb36f4af32e20465357ba78"
+}
